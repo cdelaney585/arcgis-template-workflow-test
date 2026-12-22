@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help for the synthetic ArcGIS app test.">
+  <title>Help | ArcGIS app test</title>
+  <link rel="stylesheet" href="https://js.arcgis.com/calcite-components/3.3.3/calcite.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="help-header app-header">
+    <a class="help-brand" href="./"><span>ArcGIS</span> app test</a>
+    <a href="./">Back to app &rarr;</a>
+  </header>
+
+  <main class="help-shell" id="main" tabindex="-1">
+    <div class="help-hero">
+      <p class="eyebrow">Help &amp; guidance</p>
+      <h1>Using the app test</h1>
+      <p class="help-lead">A guide to signing in, choosing layers, and checking the result of a web tool job.</p>
+    </div>
+
+    <div class="notice">
+      <p><strong>Synthetic test only.</strong> This is a test app, not a production service. Use synthetic test data only; do not rely on results for operational decisions. Available functionality and behavior have not been verified.</p>
+    </div>
+
+    <div class="help-grid">
+      <div class="help-content">
+        <section class="help-section" id="getting-started">
+          <p class="eyebrow">01 / Get started</p>
+          <h2>Sign in and select layers</h2>
+          <ol>
+            <li><strong>Sign in.</strong> If prompted, use an authorized ArcGIS account and follow the sign-in flow. Access depends on your organization and permissions.</li>
+            <li><strong>Select a point layer.</strong> Choose an accessible point feature layer from the options provided by the app.</li>
+            <li><strong>Select a polygon layer.</strong> Choose an accessible polygon feature layer. Check that both layers are appropriate for the configured web tool and contain the required data.</li>
+          </ol>
+          <p>Layer availability, accepted inputs, and any required fields depend on the app and tool configuration. If a layer is missing or rejected, check its geometry, access, and tool requirements.</p>
+        </section>
+
+        <section class="help-section" id="run">
+          <p class="eyebrow">02 / Run the tool</p>
+          <h2>Submit and follow the job</h2>
+          <p>After selecting the inputs, use the app's run control if available. The configured web tool processes the inputs as a job. Submission and processing may take time or fail; do not assume an output exists until the job reports success and you can verify it.</p>
+          <h3>Understand status</h3>
+          <p>If status is displayed, it may indicate that a job is queued, running, succeeded, failed, or canceled. Exact labels and available details depend on the app and service. Check any displayed message before retrying; a retry may start another job or incur additional cost.</p>
+        </section>
+
+        <section class="help-section" id="output">
+          <p class="eyebrow">03 / Review the result</p>
+          <h2>Private hosted output</h2>
+          <p>The intended test workflow creates a private hosted output when the job succeeds and the necessary configuration and permissions are in place. Creation, ownership, location, and sharing are not verified. Check the resulting item's sharing settings rather than assuming it is private.</p>
+          <p>If an output is created, look for it in the app or in the appropriate ArcGIS organization's content, using an account authorized to access it. Only users with the necessary permissions can access a private item. Consult your organization before changing sharing or deleting test outputs.</p>
+        </section>
+
+        <section class="help-section" id="troubleshooting">
+          <p class="eyebrow">04 / When things go wrong</p>
+          <h2>Errors and limitations</h2>
+          <p>Sign-in, layer access, service availability, input compatibility, hosting privileges, and organization policies can affect the test. A successful submission does not guarantee successful processing or output creation.</p>
+          <ul>
+            <li>Read the displayed error or job message and verify your access and input layers.</li>
+            <li>If a job fails or its status is unclear, check for an existing output before retrying.</li>
+            <li>A map, layer, or output may not load if it is unavailable or your account lacks access.</li>
+          </ul>
+          <p>Support contact for this test is unknown. Follow your organization's usual internal escalation process if one exists; do not send credentials or sensitive data in a report.</p>
+        </section>
+
+        <section class="help-section" id="sign-out">
+          <p class="eyebrow">05 / Finish</p>
+          <h2>Sign out</h2>
+          <p>Use the app's sign-out control if one is available. Signing out of the app may not end other ArcGIS or organization sessions; follow your organization's guidance for ending those sessions, especially on a shared device.</p>
+        </section>
+      </div>
+
+      <aside class="help-aside" aria-label="Help navigation and important information">
+        <div class="help-card">
+          <h2>On this page</h2>
+          <nav aria-label="Help sections">
+            <ul>
+              <li><a href="#getting-started">Sign in &amp; layers</a></li>
+              <li><a href="#run">Run &amp; job status</a></li>
+              <li><a href="#output">Private hosted output</a></li>
+              <li><a href="#troubleshooting">Errors &amp; limitations</a></li>
+              <li><a href="#sign-out">Sign out</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="help-card">
+          <p class="eyebrow">Before you run</p>
+          <h2>Costs may apply</h2>
+          <p>Running the web tool, storing hosted data, or using related ArcGIS services may consume credits or incur charges. Costs depend on the services, data, and your organization's agreement. Check with your administrator before running or retrying.</p>
+        </div>
+      </aside>
+    </div>
+    <footer class="help-footer">Synthetic ArcGIS app test &middot; <a href="./">Return to the app</a></footer>
+  </main>
+</body>
+</html>

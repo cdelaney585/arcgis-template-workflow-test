@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="initial-scale=1, width=device-width">
+  <title>ArcGIS Template Workflow Test</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="https://js.arcgis.com/5.2/"></script>
+  <script type="module" src="./app.js"></script>
+  <style>html, body, calcite-shell { height: 100%; margin: 0; } #map { display: block; width: 100%; height: 100%; min-height: 24rem; } [hidden] { display: none !important; }</style>
+</head>
+<body>
+  <calcite-shell>
+    <calcite-shell-panel slot="panel-start" position="start" width-scale="l" display-mode="dock">
+      <calcite-panel heading="Template workflow test">
+        <calcite-notice open kind="warning" id="configNotice" hidden>
+          <div slot="title">Configuration</div>
+          <div slot="message" id="configMessage"></div>
+        </calcite-notice>
+
+        <div style="padding:12px">
+          <calcite-button id="authButton" width="full" disabled>Sign in</calcite-button>
+          <calcite-label>User
+            <calcite-input id="userName" read-only placeholder="Signed out"></calcite-input>
+          </calcite-label>
+
+          <calcite-label>Point feature layer
+            <calcite-select id="pointSelect" disabled>
+              <calcite-option value="">Choose a point layer</calcite-option>
+            </calcite-select>
+          </calcite-label>
+          <calcite-label>Polygon feature layer
+            <calcite-select id="polygonSelect" disabled>
+              <calcite-option value="">Choose a polygon layer</calcite-option>
+            </calcite-select>
+          </calcite-label>
+
+          <calcite-button id="loadSynthetic" appearance="outline" width="full" disabled>Load synthetic fixture</calcite-button>
+          <calcite-button id="submitButton" width="full" disabled>Submit web tool</calcite-button>
+
+          <calcite-progress id="progress" hidden></calcite-progress>
+          <div id="status" role="status" aria-live="polite">Starting…</div>
+          <calcite-notice id="errorAlert" kind="danger" open hidden role="alert">
+            <div slot="title">Error</div>
+            <div slot="message" id="errorMessage"></div>
+          </calcite-notice>
+          <div id="resultLink"></div>
+          <div id="partialResources" aria-live="polite"></div>
+          <calcite-link href="./help.html">Help</calcite-link>
+        </div>
+      </calcite-panel>
+    </calcite-shell-panel>
+
+    <div id="mapContainer" class="map-container"></div>
+  </calcite-shell>
+</body>
+</html>
